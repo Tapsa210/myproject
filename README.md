@@ -1,1 +1,1 @@
-"My First Git Project" 
+"My first GitHub project" 
